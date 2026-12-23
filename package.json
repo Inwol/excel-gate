@@ -1,0 +1,37 @@
+{
+  "name": "excel-gate",
+  "version": "0.1.0",
+  "description": "Validate XLSX files and preview versioned changes before import",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Inwol/excel-gate.git"
+  },
+  "engines": {
+    "node": ">=24.12"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "demo": "node src/server.js --demo",
+    "test": "node --test test/*.test.js",
+    "test:ui": "node test/browser.js"
+  },
+  "dependencies": {
+    "esbuild": "0.28.2",
+    "fast-xml-parser": "5.12.1",
+    "fflate": "0.8.4"
+  },
+  "exports": "./src/index.js",
+  "main": "./src/index.js",
+  "files": [
+    "src",
+    "web",
+    "README.md",
+    "LICENSE"
+  ],
+  "devDependencies": {
+    "playwright": "1.66.1"
+  }
+}

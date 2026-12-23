@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" /><title>
+    ExcelGate · 변경 검토</title
+  ><link rel="stylesheet" href="/style.css" />
+  <script defer src="/app.js"></script>
+  <header>
+    <div>
+      <strong><i>E</i>ExcelGate</strong><span class="pill">브라우저에서 처리</span
+      ><button id="reset">초기화</button>
+    </div>
+  </header>
+  <main>
+    <div class="banner">
+      <small>상품 목록 · 가져오기</small>
+      <h1>저장 전에 달라진 값을 확인하세요</h1>
+      <p>코드, 버전, 상품명, 단가, 분류 열을 사용합니다. 새 상품의 버전은 비워 두세요.</p>
+      <div class="row">
+        <label class="drop">XLSX 열기<input type="file" id="file" accept=".xlsx" /></label
+        ><button id="example">예시 파일 받기</button><button id="template">현재 목록 받기</button>
+      </div>
+    </div>
+    <div id="error" class="error" role="alert"></div>
+    <div id="stats" class="stats"></div>
+    <section>
+      <div class="row spread">
+        <h2 id="fileName">예시 변경 내역</h2>
+        <div class="row">
+          <button id="problem">오류 예시</button><button id="errors">오류표 받기</button
+          ><button class="primary" id="apply">변경 적용</button>
+        </div>
+      </div>
+      <p id="message"></p>
+      <div class="scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>행</th>
+              <th>코드</th>
+              <th>상태</th>
+              <th>변경 내용</th>
+              <th>검사 결과</th>
+            </tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+    <small
+      >파일은 서버에 전송하지 않습니다. 변경 사항은 현재 탭에서만 유지됩니다. 새로고침 전 현재 목록을
+      내려받으세요.</small
+    >
+  </main>
+</html>
